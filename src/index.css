@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body{
+  background:#0f0f0f;
+  color:white;
+  font-family: system-ui, sans-serif;
+}
+
+::-webkit-scrollbar{
+  height:8px;
+}
+
+::-webkit-scrollbar-thumb{
+  background:#444;
+  border-radius:10px;
+}
